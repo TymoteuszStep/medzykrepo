@@ -1,0 +1,8 @@
+edytuj plik
+git status
+git Add -A/./nazwa pliku
+git commit -m"nazwa"
+git push
+
+git push origin test
+git checkout main / -b test origin/main
